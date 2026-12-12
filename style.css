@@ -298,3 +298,7 @@ textarea:focus-visible {
         transform: none !important;
     }
 }
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
