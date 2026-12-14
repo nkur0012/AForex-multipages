@@ -313,3 +313,10 @@ html {
     height: 100%;
     border: 0;
 }
+/* LOGO STYLING */
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
